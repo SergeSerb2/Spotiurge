@@ -7,7 +7,7 @@ nav_order: 20
 # Audit and plan
 
 Baseline: `SergeSerb2/Spotiurge` main, `e46f894`, fetched October 6, 2026.
-`AGENTS.md` overrides inherited upstream product policy. `CONTRIBUTING.md`
+`CONTRIBUTING.md`
 defines checks and matched deterministic visual comparisons.
 
 The desktop foundation is Rust 1.98, egui/eframe with OpenGL, a Tokio backend,
